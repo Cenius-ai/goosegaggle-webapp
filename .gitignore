@@ -1,0 +1,13 @@
+# Local flock data and demo leftovers
+.env
+state.json
+demo-state.json
+*.tmp
+
+# Python build artefacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.egg-info/

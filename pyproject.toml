@@ -1,0 +1,22 @@
+# GooseGaggle is a single standard-library Python file; this manifest exists so
+# the project has a conventional root manifest and an installable console script.
+# Installing it is optional - `python3 goosegaggle.py <command>` always works.
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "goosegaggle"
+version = "1.0.0"
+description = "Poultry flock egg tally, molting and brood pause flags, and a weekly feed-conversion report - standard library only."
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+goosegaggle = "goosegaggle:main"
+
+[tool.setuptools]
+py-modules = ["goosegaggle"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

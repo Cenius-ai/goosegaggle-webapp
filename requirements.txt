@@ -1,0 +1,3 @@
+# GooseGaggle is standard-library only: it installs nothing from a package index.
+# This file is kept so the project has the conventional dependency manifest, and
+# so `pip install -r requirements.txt` is a valid (no-op) step.
