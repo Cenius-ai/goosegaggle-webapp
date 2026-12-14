@@ -92,7 +92,7 @@ _Full guide: [`USAGE.md`](USAGE.md)_
 
 ## Architecture
 
-No external services required: the entire command-line tool runs from this Full-stack app repo (24 files). Top-level layout: `tests/`. One command (`./install.sh`) covers dependency setup and demo-data seeding. Full setup details: [`INSTALL.md`](INSTALL.md).
+No external services required: the entire command-line tool runs from this Full-stack app repo (14 files). Top-level layout: `tests/`. One command (`./install.sh`) covers dependency setup and demo-data seeding. Full setup details: [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
